@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeFinder — Buy & Rent Houses</title>
+  <style>
+    :root{
+      --accent:#10b981; /* green accent */
+      --bg:#f3f4f6;
+      --text:#111827;
+      --muted:#6b7280;
+      --radius:10px;
+      --shadow:0 3px 6px rgba(0,0,0,0.1);
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:var(--bg);color:var(--text)}
+    
+    header{padding:16px 24px;background:white;box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center}
+    .logo{font-size:22px;font-weight:700;color:var(--accent)}
+    nav a{margin:0 10px;text-decoration:none;color:var(--text);font-weight:500}
+    nav a:hover{color:var(--accent)}
+
+    main{display:grid;grid-template-columns:250px 1fr;gap:20px;max-width:1200px;margin:20px auto;padding:0 20px}
+    
+    aside{background:white;padding:20px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    aside h3{margin-bottom:10px;font-size:18px;color:var(--accent)}
+    .filter{margin-bottom:20px}
+    .filter label{display:block;margin:6px 0;color:var(--muted)}
+    select,input{width:100%;padding:8px;border:1px solid #ddd;border-radius:var(--radius);margin-top:4px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .card{background:white;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:transform .2s}
+    .card:hover{transform:translateY(-4px)}
+    .card img{width:100%;height:160px;object-fit:cover}
+    .card-body{padding:12px}
+    .title{font-size:17px;font-weight:600}
+    .location{color:var(--muted);font-size:14px;margin:4px 0}
+    .price{color:var(--accent);font-weight:700;font-size:15px}
+
+    footer{text-align:center;padding:20px;background:white;margin-top:30px;color:var(--muted);font-size:14px}
+    
+    @media(max-width:768px){
+      main{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HomeFinder</div>
+  <nav>
+    <a href="#">Buy</a>
+    <a href="#">Rent</a>
+    <a href="#">Sell</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <aside>
+    <h3>Filters</h3>
+    <div class="filter">
+      <label>Transaction</label>
+      <select>
+        <option>Buy</option>
+        <option>Rent</option>
+      </select>
+    </div>
+    <div class="filter">
+      <label>City</label>
+      <select>
+        <option>New York</option>
+        <option>Miami</option>
+        <option>Los Angeles</option>
+        <option>Dallas</option>
+      </select>
+    </div>
+    <div class="filter">
+      <label>Price Range</label>
+      <input type="text" placeholder="e.g. $200k - $500k">
+    </div>
+  </aside>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <img src="https://picsum.photos/seed/home1/600/400" alt="House">
+        <div class="card-body">
+          <div class="title">Luxury Villa</div>
+          <div class="location">Miami, USA</div>
+          <div class="price">$1,200,000</div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/home2/600/400" alt="House">
+        <div class="card-body">
+          <div class="title">Modern Apartment</div>
+          <div class="location">New York, USA</div>
+          <div class="price">$750,000</div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/home3/600/400" alt="House">
+        <div class="card-body">
+          <div class="title">Cozy Suburban Home</div>
+          <div class="location">Dallas, USA</div>
+          <div class="price">$350,000</div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/home4/600/400" alt="House">
+        <div class="card-body">
+          <div class="title">Beachside Cottage</div>
+          <div class="location">Los Angeles, USA</div>
+          <div class="price">$540,000</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2025 HomeFinder — Demo Housing Website
+</footer>
+
+</body>
+</html>
